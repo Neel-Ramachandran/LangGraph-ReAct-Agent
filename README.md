@@ -107,7 +107,7 @@ turn, all of their results get recorded, not just the last one.
 
 - Python
 - LangGraph + LangChain
-- Claude (via `langchain-anthropic`)
+- Claude (via `langchain-anthropic`; model id is set in `agent.py`, currently `claude-fable-5`)
 - FastAPI + Uvicorn for the web version
 
 ## Author
