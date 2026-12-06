@@ -27,6 +27,9 @@ python -m venv .venv
 pip install -r requirements.txt
 ```
 
+`requirements.txt` has no version pins, so this installs whatever's currently
+latest on PyPI for each package.
+
 Put your Anthropic key in a `.env` file in the project root:
 
 ```
